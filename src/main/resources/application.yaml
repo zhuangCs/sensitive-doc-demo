@@ -1,0 +1,18 @@
+server:
+  port: 18080
+
+
+# src/main/resources/application.yaml
+
+app:
+  input-dir: "C:/Users/Administrator/Desktop/TEST"          # 待处理文件所在目录
+  output-dir: "C:/Users/Administrator/Desktop/TEST"        # 高亮 PDF 输出目录
+  sensitive-words-file: "src/main/resources/sensitive_words.txt" # 敏感词库文件路径
+
+ocr:
+  tessdata-path: "C:/Program Files/Tesseract-OCR/tessdata" # Tesseract tessdata 路径
+  languages: "chi_sim+eng"        # OCR 语言，可同时识别中英文
+
+pdf:
+  highlight-color: "FFFF00"       # 高亮颜色（黄色），16进制RGB
+  bookmark-enabled: true          # 是否生成书签跳转
